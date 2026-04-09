@@ -10,7 +10,7 @@ function Survey() {
         <h1 style={{
             marginLeft: "10px", 
             marginRight: "10px",
-            color: textColor}}>Find your taste in hip hop by answering five questions.</h1>
+            color: textColor}}>Find your taste in hip hop by answering three questions.</h1>
         <img src={turntable_pic} alt="Turntablism" />
         <h2 style={{color: textColor}}>
             Disclaimer: You are not required to give out any of your personal data. The following questions on the survey would ask about the years of hip hop, the region and the mood.
