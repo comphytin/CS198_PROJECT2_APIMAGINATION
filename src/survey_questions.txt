@@ -1,0 +1,54 @@
+kill -9 $(lsof -t -i:<PORT>) 
+
+Survey Questions (Multiple-Choice):
+
+1. Which era of music?
+
+A. 1990 to 1995
+B. 1996 to 2000
+C. 2001 to 2005
+D. 2006 to 2009
+
+2. Which region of music?
+
+A. West Coast (mostly from California)
+B. East Coast (New York, Massachusetts, etc)
+C. Midwest (Illinois, Michigan, etc)
+D. Southern U.S.
+
+3. General mood of the song?
+
+A. Energetic
+B. Rebellious
+C. Relaxing
+D. Depressive
+
+4. Theme of the song?
+A. Romantic
+B. Political
+C. Gangsta
+D. Urban life 
+
+5. Solo Artist or Hip hop group
+A. Solo Artist 
+B. Hip hop group
+
+Returning post-survey results (Backend requirement):
+Hour 1 - 2: Express Server (Simplest Version)
+- 5 lines to start the Server
+- 1 POST endpoint for the survey
+- Returns hardcoded recommendations first
+
+Hour 3-4: Connect Frontend to Backend
+- Install axios in React 
+- Replace mock data with real API calls
+- Test the full flow
+
+Hour 5-6: Spotify API
+- Get credentials (takes 10 min)
+- Replace hardcoded songs with real Spotify search
+- Handle errors gracefully
+
+Hour 7: Database (JSON File)
+- Save each survey to a File
+- 10 lines of code with fs.appendFileSync

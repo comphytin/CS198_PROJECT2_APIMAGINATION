@@ -1,0 +1,52 @@
+body {
+    background-color: #4b5e9d;
+}
+
+#start_searching {
+    font-size: 30px;
+    background-color: #cc6969;
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.6);
+    border-radius: 20px;
+    border: 1px solid black;
+    padding: 5px 15px;
+    transition: 1s;
+}
+
+#start_searching:hover {
+    font-size: 35px;
+}
+
+#start_searching_text {
+    text-decoration: none;
+    color: black;
+}
+
+#nasir_pic {
+    
+    bottom: 0;
+    right: 10px;
+}
+
+#mobbdeep_pic {
+    bottom: 0;
+    left: 10px;
+}
+
+#mosdef_pic {
+    top: 10%;
+    right: 10px;
+}
+
+#pharcyde_pic {
+    top: 10%;
+    left: 10px;
+}
+
+.rapper {
+    width: 25%;
+    position: absolute;
+}
+
+#caption {
+    color: white;
+}

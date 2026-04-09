@@ -1,0 +1,55 @@
+body {
+    color: white;
+}
+#hiphop_survey {
+    margin-top: 10px;
+}
+#hiphop_survey h2 {
+    text-align: left;
+    margin-left: 10px;
+}
+
+.mcQ {
+    text-align: left;
+    margin-left: 30px;
+    font-size: 25px;
+}
+
+#submit_survey {
+    float: left;
+    margin-left: 30px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    font-size: 30px;
+    background-color: #cc6969;
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.6);
+    border-radius: 20px;
+    border: 1px solid black;
+    padding: 5px 15px;
+    transition: 1s;
+}
+
+#submit_survey:hover {
+    font-size: 35px;
+    color: white;
+}
+
+#retake_survey {
+    font-size: 30px;
+    background-color: #cc6969;
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.6);
+    border-radius: 20px;
+    border: 1px solid black;
+    padding: 5px 15px;
+    transition: 1s;
+    margin-top: 15%;
+}
+
+#retake_survey:hover {
+    font-size: 35px;
+    color: white;
+}
+
+.recommendations {
+    padding: 80px;
+}

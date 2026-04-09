@@ -1,0 +1,30 @@
+@font-face {
+    font-family: 'Measter Demo';
+    src: url('../fonts/Measter Tag Font2.ttf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+h1 {
+    font-family: 'Measter Demo', sans-serif;
+}
+
+#begin_survey {
+    font-size: 30px;
+    background-color: #cc6969;
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.6);
+    border-radius: 20px;
+    border: 1px solid black;
+    padding: 5px 15px;
+    transition: 1s;
+}
+
+#begin_survey_text {
+    text-decoration: none;
+    color: black;
+}
+
+#begin_survey:hover {
+    font-size: 35px;
+}
+
